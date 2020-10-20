@@ -75,7 +75,7 @@ https://next-auth.js.org/schemas/models
 - `blocks` A json array of blocks that represent data displayed on the page. This will represent the entire page and is really just a json object. The object data is based loosely off of [editor.js](https://editorjs.io/)' blocks. More information on this can be found on the [blocks page](wiki/Page-Blocks).
   ```json
   {
-    "title": Writzsol,
+    "title": "Writzsol",
     "blocks": [
       {
         "type": "header",
@@ -89,10 +89,10 @@ https://next-auth.js.org/schemas/models
         "data": {
           "url": "https://..../../",
           "caption": "A Turtle",
-          ...Image Settings
+          "...Image Settings": "...More Settings"
         }
       }
     ],
-    "version": 0.2.5
+    "version": "0.2.5"
   }
   ```
